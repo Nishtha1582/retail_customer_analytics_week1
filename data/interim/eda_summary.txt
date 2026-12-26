@@ -1,0 +1,10 @@
+Raw rows: 1202
+Rows after exact duplicate removal: 1200
+Exact duplicate rows removed: 2
+Rows retained: 1200 (99.8%)
+Total sales (recalculated): 6,367,051.52
+Unique customers: 235
+Unique transactions: 1200
+High amount records flagged for review (IQR rule): 128
+Top sales category: Electronics
+Top transaction region: East
